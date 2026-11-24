@@ -1,0 +1,15 @@
+@font-face {
+    font-family: "Oups_Clean";
+    src: url(../fonts/Oups_Clean.otf) format("opentype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+h1 {
+    font-family: Oups_Clean, Helvetica, sans-serif;
+    
+}
+
+.form-control {
+    border: 1px solid #000;
+}
